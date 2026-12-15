@@ -1,0 +1,46 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 20px;
+}
+
+nav {
+    background-color: #dbeafe;
+    padding: 15px;
+}
+
+main {
+    background-color: #f4f7fb;
+    font-size: 18px;
+    padding: 20px;
+}
+
+footer {
+    background-color: #1e3a5f;
+    color: white;
+    padding: 15px;
+}
+
+li {
+    display: inline-block;
+    width: 150px;
+    padding: 10px;
+}
+
+h1 {
+    text-align: center;
+    font-family: Georgia, serif;
+    color: #1e3a5f;
+}
+
+p {
+    line-height: 1.6;
+}
