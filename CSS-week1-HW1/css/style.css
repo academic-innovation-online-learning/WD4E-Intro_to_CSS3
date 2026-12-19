@@ -1,53 +1,94 @@
-/* CSS Week 1 Homework */
+
+/* GENERAL STYLING */
+* {
+    box-sizing: border-box;
+}
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 150%;
-    margin: 0;
+    font-size: 120%;
+    margin: 2%;
+    padding: 1%;
+    background-color: #f4f7f5;
+    color: #263238;
 }
 
+/* HEADER */
 header {
     background-color: #dceaf7;
     padding: 20px;
+    text-align: center;
 }
 
+/* NAVIGATION */
 nav {
+    display: inline-block;
+    width: 80%;
     background-color: #24476b;
-    padding: 10px;
+    padding: 15px;
+    vertical-align: middle;
 }
 
 nav ul {
     list-style-type: none;
     padding: 0;
     margin: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
 }
 
-li {
+nav li {
     display: inline-block;
-    width: 30%;
+    width: auto;
+    padding: 10px;
+    margin: 5px;
+    border: 2px solid white;
+    border-radius: 10px;
 }
 
 nav a {
     color: white;
     text-decoration: none;
+    font-weight: bold;
 }
 
+/* DESCENDANT SELECTOR */
+nav img {
+    width: 10%;
+    height: auto;
+}
+
+/* LIST ITEMS */
+li {
+    padding: 8px;
+    margin: 5px;
+}
+
+/* MAIN CONTENT */
 main {
-    background-color: #f2f2f2;
+    background-color: #ffffff;
     font-size: 100%;
-    padding: 20px;
+    padding: 25px;
+    margin: 15px 0;
 }
 
-footer {
-    background-color: #24476b;
+/* SKIP LINK */
+.skip-link {
+    position: absolute;
+    left: -10000px;
+    top: auto;
+}
+
+.skip-link:focus {
+    position: static;
+    display: inline-block;
+    padding: 10px;
+    background-color: #172b40;
     color: white;
-    padding: 15px;
 }
 
-footer a {
-    color: white;
-}
-
+/* HEADINGS */
 h1 {
     text-align: center;
     font-family: Georgia, serif;
@@ -56,11 +97,59 @@ h1 {
     padding: 15px;
 }
 
+/* GRID LAYOUT */
+.grid {
+    display: grid;
+    grid-template-columns: 40% 40%;
+    justify-content: center;
+    align-items: center;
+    row-gap: 25px;
+    column-gap: 5%;
+    margin: 20px auto;
+}
+
+.grid img {
+    width: 100%;
+    height: auto;
+    border: 3px solid #24476b;
+    border-radius: 8px;
+}
+
+/* FLEX LAYOUT */
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+
+.flex p {
+    flex: 1 1 40%;
+    padding: 15px;
+    background-color: #eaf2f8;
+    border-radius: 8px;
+}
+
+/* IMAGES */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* PARAGRAPHS */
 p {
     line-height: 1.5;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
+/* FOOTER */
+footer {
+    background-color: #24476b;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+footer a {
+    color: white;
 }
